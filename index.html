@@ -132,27 +132,50 @@
             transition: all 0.3s;
         }
 
-        /* === АДАПТИВ ДЛЯ ТЕЛЕФОНОВ === */
-        @media (max-width: 768px) {
-            body { font-size: 16px; }
-            header { padding: 12px 0; }
-            nav { flex-direction: column; gap: 10px; }
-            nav a { margin: 0 8px; font-size: 0.9rem; }
-            
-            .hero {
-                padding-top: 110px;
-                min-height: 100dvh;
-            }
-            .hero h1 { font-size: 2.6rem; }
-            .hero p { font-size: 1.15rem; }
-            h2 { font-size: 1.85rem; }
-            
-            .cards { grid-template-columns: 1fr; }
-            .card { padding: 28px 24px; font-size: 1rem; }
-            .btn { padding: 15px 32px; font-size: 1.05rem; }
-            
-            .modal-content { margin: 8% auto; padding: 28px 22px; }
-        }
+        /* === АДАПТИВ ДЛЯ ТЕЛЕФОНОВ (сильно уменьшено) === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    
+    header { padding: 10px 0; }
+    nav { flex-direction: column; gap: 8px; }
+    nav a { margin: 0 6px; font-size: 0.85rem; }
+    
+    .logo img { height: 42px; }
+    .logo span { font-size: 18px; }
+    
+    .hero {
+        padding-top: 95px;
+        padding-bottom: 50px;
+        min-height: 100dvh;
+    }
+    .hero h1 { font-size: 2.2rem; }
+    .hero p { font-size: 1.05rem; }
+    
+    h2 { font-size: 1.65rem; margin-bottom: 35px; }
+    h3 { font-size: 1.15rem; }
+    
+    section { padding: 70px 0; }
+    
+    .cards { gap: 20px; }
+    .card { 
+        padding: 24px 20px; 
+        font-size: 0.95rem;
+        border-radius: 14px;
+    }
+    
+    .btn { 
+        padding: 14px 28px; 
+        font-size: 1rem; 
+        border-radius: 40px;
+    }
+    
+    .big-text { font-size: 1.05rem; }
+    
+    .modal-content { 
+        margin: 6% auto; 
+        padding: 26px 20px; 
+    }
+}
     </style>
 </head>
 <body>
@@ -246,9 +269,10 @@
                     <p>Независимый аудит: финансы, налоги, юридическая чистота, бизнес-процессы, продажи и кадры + дорожная карта улучшений.</p>
                 </div>
                 <div class="card">
-                    <h3>6. Торговля недвижимостью</h3>
-                    <p></p>
-                </div>
+    <h3>6. Торговля коммерческой недвижимостью</h3>
+    <p>Комплексное сопровождение сделок с коммерческой недвижимостью вашего бизнеса: поиск и подбор объектов, юридическая и финансовая проверка, организация продажи или долгосрочной аренды, а также управление готовыми объектами.</p>
+    <p><strong>Результат:</strong> Максимально выгодные условия сделки и профессиональное сопровождение на всех этапах.</p>
+</div>
             </div>
         </div>
     </section>
